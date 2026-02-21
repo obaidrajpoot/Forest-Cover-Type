@@ -1,0 +1,8 @@
+{'Fir':'https://live.staticflickr.com/4416/37054397545_790ccffe52_b.jpg',
+                 'Lodgepole Pine':'https://shop-static.arborday.org/media/0002542_lodgepole-pine.jpeg',
+                 'Ponderosa Pine':'https://www.obbg.org/wp-content/uploads/A1C47E31-46EA-439C-8875-5C13C5031B60-scaled-1.jpeg',
+                 'Cottonwood':'https://media.istockphoto.com/id/183039871/photo/autumn-cottonwood-trees.jpg?s=612x612&w=0&k=20&c=KIDJt_wDjJ0Zb0Z3fD2ZTr1gbGXQzO6CioW43Box6rk=',
+                 'Aspen':'https://www.nationalforests.org/assets/blog/_1600x1600_fit_center-center_80_none/Ashley-NF_Louis-Haynes-USDA.jpg',
+                 'Douglas-fir':'https://geographic.media/wp-content/uploads/ca0008-1.jpg',
+                 'Krummholz':'https://st4.depositphotos.com/14625080/24424/i/450/depositphotos_244249720-stock-photo-trees-snowy-winter-cold-sunny.jpg',
+                }
